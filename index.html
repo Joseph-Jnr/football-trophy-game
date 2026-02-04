@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Football Trophy Replica - Game</title>
+    <link rel="icon" type="image/png" href="./assets/images/favicon.ico" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <main id="scene-wrapper">
+        <div id="scene">
+          <div class="lane" data-lane="0"></div>
+          <div class="lane" data-lane="1"></div>
+          <div class="lane" data-lane="2"></div>
+        </div>
+      </main>
+
+      <aside id="right-panel">
+        <div class="top-bar">
+          <h3 id="score-display">Score : 0</h3>
+
+          <div class="mobile-controls">
+            <button id="btn-toggle-play" class="icon-btn is-paused">
+              <img
+                src="assets/images/pause.svg"
+                class="icon-pause"
+                alt="Pause"
+              />
+              <img src="assets/images/play.svg" class="icon-play" alt="Play" />
+            </button>
+
+            <button id="btn-more" class="icon-btn">
+              <img src="assets/images/more.svg" class="icon-more" alt="More" />
+              <img
+                src="assets/images/close.svg"
+                class="icon-close"
+                alt="Close"
+              />
+            </button>
+          </div>
+        </div>
+
+        <div id="menu-container">
+          <nav id="menu">
+            <button id="btn-jouer">Jouer</button>
+
+            <button id="btn-pause">Pause</button>
+
+            <button id="btn-play">Play</button>
+
+            <button id="btn-best">Meilleur Score</button>
+
+            <button id="btn-audio">Activer/Désactiver le son</button>
+
+            <button id="btn-aide">Aide</button>
+          </nav>
+        </div>
+      </aside>
+    </div>
+
+    <div id="game-over">
+      <div class="modal-content">
+        <h2>GAME OVER</h2>
+        <p id="final-score"></p>
+        <button class="retry-btn" onclick="location.reload()">
+          Recommencer
+        </button>
+      </div>
+    </div>
+
+    <script src="./assets/js/app.js" type="module"></script>
+  </body>
+</html>
